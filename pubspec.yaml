@@ -1,0 +1,65 @@
+name: flutter_lines
+description: "A Flutter package providing Arabic and English fonts."
+version: 0.0.1
+
+homepage:
+
+environment:
+  sdk: ^3.14.2
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  fonts:
+
+    # Arabic Fonts
+
+    - family: IBMPlexSansArabic
+      fonts:
+        - asset: fonts/arabic/IBMPlexSansArabic.ttf
+
+    - family: ArefRuqaa
+      fonts:
+        - asset: fonts/arabic/ArefRuqaa.ttf
+
+    - family: Changa
+      fonts:
+        - asset: fonts/arabic/Changa.ttf
+
+    - family: ReadexPro
+      fonts:
+        - asset: fonts/arabic/ReadexPro.ttf
+
+    - family: Rubik
+      fonts:
+        - asset: fonts/arabic/Rubik.ttf
+
+    # English Fonts
+
+    - family: Inter_18pt
+      fonts:
+        - asset: fonts/english/Inter_18pt.ttf
+
+    - family: Nunito
+      fonts:
+        - asset: fonts/english/Nunito.ttf
+
+    - family: JetBrainsMono
+      fonts:
+        - asset: fonts/english/JetBrainsMono.ttf
+
+    - family: PlayfairDisplay
+      fonts:
+        - asset: fonts/english/PlayfairDisplay.ttf
+
+    - family: Montserrat
+      fonts:
+        - asset: fonts/english/Montserrat.ttf
